@@ -1,0 +1,431 @@
+{'Ni-Ni': 972, 'Mn-Mn': 324, 'Ni-Mn': 1296, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6900.794897427672 025_LiNiO2_075_LiNi05Mn05O2_0.vasp 
+
+{'Ni-Ni': 970, 'Mn-Mn': 322, 'Ni-Mn': 1300, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6898.259219312205 025_LiNiO2_075_LiNi05Mn05O2_1.vasp 
+
+{'Ni-Ni': 970, 'Mn-Mn': 322, 'Ni-Mn': 1300, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6898.6641437715025 025_LiNiO2_075_LiNi05Mn05O2_2.vasp 
+
+{'Ni-Ni': 968, 'Mn-Mn': 320, 'Ni-Mn': 1304, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6895.380523258869 025_LiNiO2_075_LiNi05Mn05O2_3.vasp 
+
+{'Ni-Ni': 964, 'Mn-Mn': 316, 'Ni-Mn': 1312, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6901.526910907961 025_LiNiO2_075_LiNi05Mn05O2_4.vasp 
+
+{'Ni-Ni': 965, 'Mn-Mn': 317, 'Ni-Mn': 1310, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6896.578658024691 025_LiNiO2_075_LiNi05Mn05O2_5.vasp 
+
+{'Ni-Ni': 962, 'Mn-Mn': 314, 'Ni-Mn': 1316, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6892.908251086667 025_LiNiO2_075_LiNi05Mn05O2_6.vasp 
+
+{'Ni-Ni': 958, 'Mn-Mn': 310, 'Ni-Mn': 1324, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6903.811498487559 025_LiNiO2_075_LiNi05Mn05O2_7.vasp 
+
+{'Ni-Ni': 961, 'Mn-Mn': 313, 'Ni-Mn': 1318, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6893.853589748077 025_LiNiO2_075_LiNi05Mn05O2_8.vasp 
+
+{'Ni-Ni': 959, 'Mn-Mn': 311, 'Ni-Mn': 1322, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6899.443824270126 025_LiNiO2_075_LiNi05Mn05O2_9.vasp 
+
+{'Ni-Ni': 955, 'Mn-Mn': 307, 'Ni-Mn': 1330, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6902.194333917997 025_LiNiO2_075_LiNi05Mn05O2_10.vasp 
+
+{'Ni-Ni': 954, 'Mn-Mn': 306, 'Ni-Mn': 1332, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6895.156476943519 025_LiNiO2_075_LiNi05Mn05O2_11.vasp 
+
+{'Ni-Ni': 953, 'Mn-Mn': 305, 'Ni-Mn': 1334, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6895.534665778903 025_LiNiO2_075_LiNi05Mn05O2_12.vasp 
+
+{'Ni-Ni': 958, 'Mn-Mn': 310, 'Ni-Mn': 1324, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6904.390404966523 025_LiNiO2_075_LiNi05Mn05O2_13.vasp 
+
+{'Ni-Ni': 956, 'Mn-Mn': 308, 'Ni-Mn': 1328, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6900.099356048496 025_LiNiO2_075_LiNi05Mn05O2_14.vasp 
+
+{'Ni-Ni': 953, 'Mn-Mn': 305, 'Ni-Mn': 1334, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6892.339225922547 025_LiNiO2_075_LiNi05Mn05O2_15.vasp 
+
+{'Ni-Ni': 950, 'Mn-Mn': 302, 'Ni-Mn': 1340, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6894.375769622907 025_LiNiO2_075_LiNi05Mn05O2_16.vasp 
+
+{'Ni-Ni': 951, 'Mn-Mn': 303, 'Ni-Mn': 1338, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6890.129102119885 025_LiNiO2_075_LiNi05Mn05O2_17.vasp 
+
+{'Ni-Ni': 950, 'Mn-Mn': 302, 'Ni-Mn': 1340, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6900.517532578455 025_LiNiO2_075_LiNi05Mn05O2_18.vasp 
+
+{'Ni-Ni': 953, 'Mn-Mn': 305, 'Ni-Mn': 1334, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6897.731680066373 025_LiNiO2_075_LiNi05Mn05O2_19.vasp 
+
+{'Ni-Ni': 947, 'Mn-Mn': 299, 'Ni-Mn': 1346, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6897.688415381986 025_LiNiO2_075_LiNi05Mn05O2_20.vasp 
+
+{'Ni-Ni': 944, 'Mn-Mn': 296, 'Ni-Mn': 1352, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6891.8656698039285 025_LiNiO2_075_LiNi05Mn05O2_21.vasp 
+
+{'Ni-Ni': 943, 'Mn-Mn': 295, 'Ni-Mn': 1354, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6901.222725137227 025_LiNiO2_075_LiNi05Mn05O2_22.vasp 
+
+{'Ni-Ni': 942, 'Mn-Mn': 294, 'Ni-Mn': 1356, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6875.766069787131 025_LiNiO2_075_LiNi05Mn05O2_23.vasp 
+
+{'Ni-Ni': 943, 'Mn-Mn': 295, 'Ni-Mn': 1354, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6895.63918259333 025_LiNiO2_075_LiNi05Mn05O2_24.vasp 
+
+{'Ni-Ni': 941, 'Mn-Mn': 293, 'Ni-Mn': 1358, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6891.798124529805 025_LiNiO2_075_LiNi05Mn05O2_25.vasp 
+
+{'Ni-Ni': 949, 'Mn-Mn': 301, 'Ni-Mn': 1342, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6903.799091318137 025_LiNiO2_075_LiNi05Mn05O2_26.vasp 
+
+{'Ni-Ni': 936, 'Mn-Mn': 288, 'Ni-Mn': 1368, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6900.874646653573 025_LiNiO2_075_LiNi05Mn05O2_27.vasp 
+
+{'Ni-Ni': 937, 'Mn-Mn': 289, 'Ni-Mn': 1366, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6892.366344695743 025_LiNiO2_075_LiNi05Mn05O2_28.vasp 
+
+{'Ni-Ni': 937, 'Mn-Mn': 289, 'Ni-Mn': 1366, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6885.836617436577 025_LiNiO2_075_LiNi05Mn05O2_29.vasp 
+
+{'Ni-Ni': 941, 'Mn-Mn': 293, 'Ni-Mn': 1358, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6900.6545337157295 025_LiNiO2_075_LiNi05Mn05O2_30.vasp 
+
+{'Ni-Ni': 934, 'Mn-Mn': 286, 'Ni-Mn': 1372, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6889.955603045651 025_LiNiO2_075_LiNi05Mn05O2_31.vasp 
+
+{'Ni-Ni': 931, 'Mn-Mn': 283, 'Ni-Mn': 1378, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6886.863384076689 025_LiNiO2_075_LiNi05Mn05O2_32.vasp 
+
+{'Ni-Ni': 934, 'Mn-Mn': 286, 'Ni-Mn': 1372, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6877.264401915559 025_LiNiO2_075_LiNi05Mn05O2_33.vasp 
+
+{'Ni-Ni': 941, 'Mn-Mn': 293, 'Ni-Mn': 1358, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6880.765250411027 025_LiNiO2_075_LiNi05Mn05O2_34.vasp 
+
+{'Ni-Ni': 941, 'Mn-Mn': 293, 'Ni-Mn': 1358, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6883.113437881849 025_LiNiO2_075_LiNi05Mn05O2_35.vasp 
+
+{'Ni-Ni': 934, 'Mn-Mn': 286, 'Ni-Mn': 1372, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6873.153385866002 025_LiNiO2_075_LiNi05Mn05O2_36.vasp 
+
+{'Ni-Ni': 943, 'Mn-Mn': 295, 'Ni-Mn': 1354, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6891.972909904218 025_LiNiO2_075_LiNi05Mn05O2_37.vasp 
+
+{'Ni-Ni': 929, 'Mn-Mn': 281, 'Ni-Mn': 1382, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6888.763648653464 025_LiNiO2_075_LiNi05Mn05O2_38.vasp 
+
+{'Ni-Ni': 937, 'Mn-Mn': 289, 'Ni-Mn': 1366, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6871.347951214044 025_LiNiO2_075_LiNi05Mn05O2_39.vasp 
+
+{'Ni-Ni': 922, 'Mn-Mn': 274, 'Ni-Mn': 1396, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6868.904686883671 025_LiNiO2_075_LiNi05Mn05O2_40.vasp 
+
+{'Ni-Ni': 930, 'Mn-Mn': 282, 'Ni-Mn': 1380, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6893.663924695273 025_LiNiO2_075_LiNi05Mn05O2_41.vasp 
+
+{'Ni-Ni': 931, 'Mn-Mn': 283, 'Ni-Mn': 1378, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6896.814958760923 025_LiNiO2_075_LiNi05Mn05O2_42.vasp 
+
+{'Ni-Ni': 927, 'Mn-Mn': 279, 'Ni-Mn': 1386, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6900.144007074715 025_LiNiO2_075_LiNi05Mn05O2_43.vasp 
+
+{'Ni-Ni': 929, 'Mn-Mn': 281, 'Ni-Mn': 1382, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6895.357556460263 025_LiNiO2_075_LiNi05Mn05O2_44.vasp 
+
+{'Ni-Ni': 925, 'Mn-Mn': 277, 'Ni-Mn': 1390, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6885.623660799815 025_LiNiO2_075_LiNi05Mn05O2_45.vasp 
+
+{'Ni-Ni': 935, 'Mn-Mn': 287, 'Ni-Mn': 1370, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6901.866137927563 025_LiNiO2_075_LiNi05Mn05O2_46.vasp 
+
+{'Ni-Ni': 934, 'Mn-Mn': 286, 'Ni-Mn': 1372, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6907.1520017017165 025_LiNiO2_075_LiNi05Mn05O2_47.vasp 
+
+{'Ni-Ni': 923, 'Mn-Mn': 275, 'Ni-Mn': 1394, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6877.168853395443 025_LiNiO2_075_LiNi05Mn05O2_48.vasp 
+
+{'Ni-Ni': 928, 'Mn-Mn': 280, 'Ni-Mn': 1384, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6887.7179493118665 025_LiNiO2_075_LiNi05Mn05O2_49.vasp 
+
+{'Ni-Ni': 929, 'Mn-Mn': 281, 'Ni-Mn': 1382, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6887.919893087015 025_LiNiO2_075_LiNi05Mn05O2_50.vasp 
+
+{'Ni-Ni': 936, 'Mn-Mn': 288, 'Ni-Mn': 1368, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6909.17126125116 025_LiNiO2_075_LiNi05Mn05O2_51.vasp 
+
+{'Ni-Ni': 930, 'Mn-Mn': 282, 'Ni-Mn': 1380, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6883.735626646477 025_LiNiO2_075_LiNi05Mn05O2_52.vasp 
+
+{'Ni-Ni': 930, 'Mn-Mn': 282, 'Ni-Mn': 1380, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6899.747218831091 025_LiNiO2_075_LiNi05Mn05O2_53.vasp 
+
+{'Ni-Ni': 917, 'Mn-Mn': 269, 'Ni-Mn': 1406, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6895.957445088536 025_LiNiO2_075_LiNi05Mn05O2_54.vasp 
+
+{'Ni-Ni': 922, 'Mn-Mn': 274, 'Ni-Mn': 1396, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6876.714156176363 025_LiNiO2_075_LiNi05Mn05O2_55.vasp 
+
+{'Ni-Ni': 919, 'Mn-Mn': 271, 'Ni-Mn': 1402, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6904.411668827563 025_LiNiO2_075_LiNi05Mn05O2_56.vasp 
+
+{'Ni-Ni': 920, 'Mn-Mn': 272, 'Ni-Mn': 1400, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6897.294012440327 025_LiNiO2_075_LiNi05Mn05O2_57.vasp 
+
+{'Ni-Ni': 930, 'Mn-Mn': 282, 'Ni-Mn': 1380, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6898.706000959532 025_LiNiO2_075_LiNi05Mn05O2_58.vasp 
+
+{'Ni-Ni': 931, 'Mn-Mn': 283, 'Ni-Mn': 1378, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6894.034441623433 025_LiNiO2_075_LiNi05Mn05O2_59.vasp 
+
+{'Ni-Ni': 925, 'Mn-Mn': 277, 'Ni-Mn': 1390, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6890.217544669806 025_LiNiO2_075_LiNi05Mn05O2_60.vasp 
+
+{'Ni-Ni': 923, 'Mn-Mn': 275, 'Ni-Mn': 1394, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6923.386900474324 025_LiNiO2_075_LiNi05Mn05O2_61.vasp 
+
+{'Ni-Ni': 937, 'Mn-Mn': 289, 'Ni-Mn': 1366, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6906.736238313983 025_LiNiO2_075_LiNi05Mn05O2_62.vasp 
+
+{'Ni-Ni': 929, 'Mn-Mn': 281, 'Ni-Mn': 1382, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6883.361735359732 025_LiNiO2_075_LiNi05Mn05O2_63.vasp 
+
+{'Ni-Ni': 919, 'Mn-Mn': 271, 'Ni-Mn': 1402, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6900.395694125936 025_LiNiO2_075_LiNi05Mn05O2_64.vasp 
+
+{'Ni-Ni': 910, 'Mn-Mn': 262, 'Ni-Mn': 1420, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6888.525633808876 025_LiNiO2_075_LiNi05Mn05O2_65.vasp 
+
+{'Ni-Ni': 926, 'Mn-Mn': 278, 'Ni-Mn': 1388, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6888.272188989692 025_LiNiO2_075_LiNi05Mn05O2_66.vasp 
+
+{'Ni-Ni': 929, 'Mn-Mn': 281, 'Ni-Mn': 1382, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6897.9924010100085 025_LiNiO2_075_LiNi05Mn05O2_67.vasp 
+
+{'Ni-Ni': 923, 'Mn-Mn': 275, 'Ni-Mn': 1394, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6885.178034597139 025_LiNiO2_075_LiNi05Mn05O2_68.vasp 
+
+{'Ni-Ni': 927, 'Mn-Mn': 279, 'Ni-Mn': 1386, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6883.439957534504 025_LiNiO2_075_LiNi05Mn05O2_69.vasp 
+
+{'Ni-Ni': 922, 'Mn-Mn': 274, 'Ni-Mn': 1396, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6903.960818861649 025_LiNiO2_075_LiNi05Mn05O2_70.vasp 
+
+{'Ni-Ni': 930, 'Mn-Mn': 282, 'Ni-Mn': 1380, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6924.669777973033 025_LiNiO2_075_LiNi05Mn05O2_71.vasp 
+
+{'Ni-Ni': 916, 'Mn-Mn': 268, 'Ni-Mn': 1408, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6903.001816011615 025_LiNiO2_075_LiNi05Mn05O2_72.vasp 
+
+{'Ni-Ni': 924, 'Mn-Mn': 276, 'Ni-Mn': 1392, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6901.581061159982 025_LiNiO2_075_LiNi05Mn05O2_73.vasp 
+
+{'Ni-Ni': 924, 'Mn-Mn': 276, 'Ni-Mn': 1392, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6897.249063226766 025_LiNiO2_075_LiNi05Mn05O2_74.vasp 
+
+{'Ni-Ni': 921, 'Mn-Mn': 273, 'Ni-Mn': 1398, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6882.365034290644 025_LiNiO2_075_LiNi05Mn05O2_75.vasp 
+
+{'Ni-Ni': 928, 'Mn-Mn': 280, 'Ni-Mn': 1384, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6908.278382741811 025_LiNiO2_075_LiNi05Mn05O2_76.vasp 
+
+{'Ni-Ni': 925, 'Mn-Mn': 277, 'Ni-Mn': 1390, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6902.923829450475 025_LiNiO2_075_LiNi05Mn05O2_77.vasp 
+
+{'Ni-Ni': 933, 'Mn-Mn': 285, 'Ni-Mn': 1374, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6925.770236137746 025_LiNiO2_075_LiNi05Mn05O2_78.vasp 
+
+{'Ni-Ni': 922, 'Mn-Mn': 274, 'Ni-Mn': 1396, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6912.70214573958 025_LiNiO2_075_LiNi05Mn05O2_79.vasp 
+
+{'Ni-Ni': 926, 'Mn-Mn': 278, 'Ni-Mn': 1388, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6900.095331988056 025_LiNiO2_075_LiNi05Mn05O2_80.vasp 
+
+{'Ni-Ni': 916, 'Mn-Mn': 268, 'Ni-Mn': 1408, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6887.982113241684 025_LiNiO2_075_LiNi05Mn05O2_81.vasp 
+
+{'Ni-Ni': 924, 'Mn-Mn': 276, 'Ni-Mn': 1392, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6917.020692212874 025_LiNiO2_075_LiNi05Mn05O2_82.vasp 
+
+{'Ni-Ni': 930, 'Mn-Mn': 282, 'Ni-Mn': 1380, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6915.111205202368 025_LiNiO2_075_LiNi05Mn05O2_83.vasp 
+
+{'Ni-Ni': 919, 'Mn-Mn': 271, 'Ni-Mn': 1402, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6886.453016504465 025_LiNiO2_075_LiNi05Mn05O2_84.vasp 
+
+{'Ni-Ni': 929, 'Mn-Mn': 281, 'Ni-Mn': 1382, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6918.314193200111 025_LiNiO2_075_LiNi05Mn05O2_85.vasp 
+
+{'Ni-Ni': 929, 'Mn-Mn': 281, 'Ni-Mn': 1382, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6908.24503404585 025_LiNiO2_075_LiNi05Mn05O2_86.vasp 
+
+{'Ni-Ni': 914, 'Mn-Mn': 266, 'Ni-Mn': 1412, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6915.745158706413 025_LiNiO2_075_LiNi05Mn05O2_87.vasp 
+
+{'Ni-Ni': 922, 'Mn-Mn': 274, 'Ni-Mn': 1396, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6909.154883986519 025_LiNiO2_075_LiNi05Mn05O2_88.vasp 
+
+{'Ni-Ni': 924, 'Mn-Mn': 276, 'Ni-Mn': 1392, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6904.376999062488 025_LiNiO2_075_LiNi05Mn05O2_89.vasp 
+
+{'Ni-Ni': 928, 'Mn-Mn': 280, 'Ni-Mn': 1384, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6925.222468198013 025_LiNiO2_075_LiNi05Mn05O2_90.vasp 
+
+{'Ni-Ni': 918, 'Mn-Mn': 270, 'Ni-Mn': 1404, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6890.2138147962105 025_LiNiO2_075_LiNi05Mn05O2_91.vasp 
+
+{'Ni-Ni': 916, 'Mn-Mn': 268, 'Ni-Mn': 1408, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6913.669515198155 025_LiNiO2_075_LiNi05Mn05O2_92.vasp 
+
+{'Ni-Ni': 923, 'Mn-Mn': 275, 'Ni-Mn': 1394, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6903.486638243901 025_LiNiO2_075_LiNi05Mn05O2_93.vasp 
+
+{'Ni-Ni': 935, 'Mn-Mn': 287, 'Ni-Mn': 1370, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6925.7904836092175 025_LiNiO2_075_LiNi05Mn05O2_94.vasp 
+
+{'Ni-Ni': 927, 'Mn-Mn': 279, 'Ni-Mn': 1386, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6927.550191273295 025_LiNiO2_075_LiNi05Mn05O2_95.vasp 
+
+{'Ni-Ni': 924, 'Mn-Mn': 276, 'Ni-Mn': 1392, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6925.206729602893 025_LiNiO2_075_LiNi05Mn05O2_96.vasp 
+
+{'Ni-Ni': 924, 'Mn-Mn': 276, 'Ni-Mn': 1392, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6922.432001606762 025_LiNiO2_075_LiNi05Mn05O2_97.vasp 
+
+{'Ni-Ni': 920, 'Mn-Mn': 272, 'Ni-Mn': 1400, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6891.540812575023 025_LiNiO2_075_LiNi05Mn05O2_98.vasp 
+
+{'Ni-Ni': 929, 'Mn-Mn': 281, 'Ni-Mn': 1382, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6950.399502422288 025_LiNiO2_075_LiNi05Mn05O2_99.vasp 
+
+{'Ni-Ni': 924, 'Mn-Mn': 276, 'Ni-Mn': 1392, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6917.385175228004 025_LiNiO2_075_LiNi05Mn05O2_100.vasp 
+
+{'Ni-Ni': 932, 'Mn-Mn': 284, 'Ni-Mn': 1376, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6918.798424887709 025_LiNiO2_075_LiNi05Mn05O2_101.vasp 
+
+{'Ni-Ni': 937, 'Mn-Mn': 289, 'Ni-Mn': 1366, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6918.700531341956 025_LiNiO2_075_LiNi05Mn05O2_102.vasp 
+
+{'Ni-Ni': 912, 'Mn-Mn': 264, 'Ni-Mn': 1416, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6896.4919759885615 025_LiNiO2_075_LiNi05Mn05O2_103.vasp 
+
+{'Ni-Ni': 937, 'Mn-Mn': 289, 'Ni-Mn': 1366, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6894.10698768656 025_LiNiO2_075_LiNi05Mn05O2_104.vasp 
+
+{'Ni-Ni': 919, 'Mn-Mn': 271, 'Ni-Mn': 1402, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6904.360940140998 025_LiNiO2_075_LiNi05Mn05O2_105.vasp 
+
+{'Ni-Ni': 917, 'Mn-Mn': 269, 'Ni-Mn': 1406, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6919.0573880795755 025_LiNiO2_075_LiNi05Mn05O2_106.vasp 
+
+{'Ni-Ni': 920, 'Mn-Mn': 272, 'Ni-Mn': 1400, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6921.895625293653 025_LiNiO2_075_LiNi05Mn05O2_107.vasp 
+
+{'Ni-Ni': 917, 'Mn-Mn': 269, 'Ni-Mn': 1406, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6915.381266204728 025_LiNiO2_075_LiNi05Mn05O2_108.vasp 
+
+{'Ni-Ni': 931, 'Mn-Mn': 283, 'Ni-Mn': 1378, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6918.1374040005785 025_LiNiO2_075_LiNi05Mn05O2_109.vasp 
+
+{'Ni-Ni': 936, 'Mn-Mn': 288, 'Ni-Mn': 1368, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6932.218221190552 025_LiNiO2_075_LiNi05Mn05O2_110.vasp 
+
+{'Ni-Ni': 928, 'Mn-Mn': 280, 'Ni-Mn': 1384, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6926.439912480926 025_LiNiO2_075_LiNi05Mn05O2_111.vasp 
+
+{'Ni-Ni': 919, 'Mn-Mn': 271, 'Ni-Mn': 1402, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6905.417804673023 025_LiNiO2_075_LiNi05Mn05O2_112.vasp 
+
+{'Ni-Ni': 918, 'Mn-Mn': 270, 'Ni-Mn': 1404, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6916.4752423866 025_LiNiO2_075_LiNi05Mn05O2_113.vasp 
+
+{'Ni-Ni': 928, 'Mn-Mn': 280, 'Ni-Mn': 1384, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6917.784716375408 025_LiNiO2_075_LiNi05Mn05O2_114.vasp 
+
+{'Ni-Ni': 945, 'Mn-Mn': 297, 'Ni-Mn': 1350, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6944.1324187521395 025_LiNiO2_075_LiNi05Mn05O2_115.vasp 
+
+{'Ni-Ni': 930, 'Mn-Mn': 282, 'Ni-Mn': 1380, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6918.066820303377 025_LiNiO2_075_LiNi05Mn05O2_116.vasp 
+
+{'Ni-Ni': 924, 'Mn-Mn': 276, 'Ni-Mn': 1392, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6897.285132689312 025_LiNiO2_075_LiNi05Mn05O2_117.vasp 
+
+{'Ni-Ni': 913, 'Mn-Mn': 265, 'Ni-Mn': 1414, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6892.442569557471 025_LiNiO2_075_LiNi05Mn05O2_118.vasp 
+
+{'Ni-Ni': 949, 'Mn-Mn': 301, 'Ni-Mn': 1342, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6928.332799540149 025_LiNiO2_075_LiNi05Mn05O2_119.vasp 
+
+{'Ni-Ni': 925, 'Mn-Mn': 277, 'Ni-Mn': 1390, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6908.33313437359 025_LiNiO2_075_LiNi05Mn05O2_120.vasp 
+
+{'Ni-Ni': 937, 'Mn-Mn': 289, 'Ni-Mn': 1366, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6909.982859872283 025_LiNiO2_075_LiNi05Mn05O2_121.vasp 
+
+{'Ni-Ni': 921, 'Mn-Mn': 273, 'Ni-Mn': 1398, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6894.5525183625205 025_LiNiO2_075_LiNi05Mn05O2_122.vasp 
+
+{'Ni-Ni': 935, 'Mn-Mn': 287, 'Ni-Mn': 1370, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6934.4037774388125 025_LiNiO2_075_LiNi05Mn05O2_123.vasp 
+
+{'Ni-Ni': 943, 'Mn-Mn': 295, 'Ni-Mn': 1354, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6929.489742060004 025_LiNiO2_075_LiNi05Mn05O2_124.vasp 
+
+{'Ni-Ni': 909, 'Mn-Mn': 261, 'Ni-Mn': 1422, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6889.812898595238 025_LiNiO2_075_LiNi05Mn05O2_125.vasp 
+
+{'Ni-Ni': 933, 'Mn-Mn': 285, 'Ni-Mn': 1374, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6935.249263448774 025_LiNiO2_075_LiNi05Mn05O2_126.vasp 
+
+{'Ni-Ni': 920, 'Mn-Mn': 272, 'Ni-Mn': 1400, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6901.619439896637 025_LiNiO2_075_LiNi05Mn05O2_127.vasp 
+
+{'Ni-Ni': 934, 'Mn-Mn': 286, 'Ni-Mn': 1372, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6914.502284012958 025_LiNiO2_075_LiNi05Mn05O2_128.vasp 
+
+{'Ni-Ni': 941, 'Mn-Mn': 293, 'Ni-Mn': 1358, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6917.8437562643185 025_LiNiO2_075_LiNi05Mn05O2_129.vasp 
+
+{'Ni-Ni': 939, 'Mn-Mn': 291, 'Ni-Mn': 1362, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6921.646047978311 025_LiNiO2_075_LiNi05Mn05O2_130.vasp 
+
+{'Ni-Ni': 920, 'Mn-Mn': 272, 'Ni-Mn': 1400, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6892.887484685346 025_LiNiO2_075_LiNi05Mn05O2_131.vasp 
+
+{'Ni-Ni': 937, 'Mn-Mn': 289, 'Ni-Mn': 1366, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6928.374085018655 025_LiNiO2_075_LiNi05Mn05O2_132.vasp 
+
+{'Ni-Ni': 930, 'Mn-Mn': 282, 'Ni-Mn': 1380, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6933.481809361019 025_LiNiO2_075_LiNi05Mn05O2_133.vasp 
+
+{'Ni-Ni': 950, 'Mn-Mn': 302, 'Ni-Mn': 1340, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6930.844798205642 025_LiNiO2_075_LiNi05Mn05O2_134.vasp 
+
+{'Ni-Ni': 925, 'Mn-Mn': 277, 'Ni-Mn': 1390, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6913.6921130618975 025_LiNiO2_075_LiNi05Mn05O2_135.vasp 
+
+{'Ni-Ni': 936, 'Mn-Mn': 288, 'Ni-Mn': 1368, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6931.944265515783 025_LiNiO2_075_LiNi05Mn05O2_136.vasp 
+
+{'Ni-Ni': 927, 'Mn-Mn': 279, 'Ni-Mn': 1386, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6932.5910209874055 025_LiNiO2_075_LiNi05Mn05O2_137.vasp 
+
+{'Ni-Ni': 931, 'Mn-Mn': 283, 'Ni-Mn': 1378, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6939.153145833995 025_LiNiO2_075_LiNi05Mn05O2_138.vasp 
+
+{'Ni-Ni': 940, 'Mn-Mn': 292, 'Ni-Mn': 1360, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6929.175848648364 025_LiNiO2_075_LiNi05Mn05O2_139.vasp 
+
+{'Ni-Ni': 937, 'Mn-Mn': 289, 'Ni-Mn': 1366, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6916.057693820855 025_LiNiO2_075_LiNi05Mn05O2_140.vasp 
+
+{'Ni-Ni': 944, 'Mn-Mn': 296, 'Ni-Mn': 1352, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6932.611189781095 025_LiNiO2_075_LiNi05Mn05O2_141.vasp 
+
+{'Ni-Ni': 940, 'Mn-Mn': 292, 'Ni-Mn': 1360, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6938.516095208264 025_LiNiO2_075_LiNi05Mn05O2_142.vasp 
+
+{'Ni-Ni': 938, 'Mn-Mn': 290, 'Ni-Mn': 1364, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6937.876681380871 025_LiNiO2_075_LiNi05Mn05O2_143.vasp 
+
+{'Ni-Ni': 933, 'Mn-Mn': 285, 'Ni-Mn': 1374, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6929.054321810306 025_LiNiO2_075_LiNi05Mn05O2_144.vasp 
+
+{'Ni-Ni': 936, 'Mn-Mn': 288, 'Ni-Mn': 1368, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6922.3682677108345 025_LiNiO2_075_LiNi05Mn05O2_145.vasp 
+
+{'Ni-Ni': 939, 'Mn-Mn': 291, 'Ni-Mn': 1362, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6949.641955239996 025_LiNiO2_075_LiNi05Mn05O2_146.vasp 
+
+{'Ni-Ni': 929, 'Mn-Mn': 281, 'Ni-Mn': 1382, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6908.159290704779 025_LiNiO2_075_LiNi05Mn05O2_147.vasp 
+
+{'Ni-Ni': 942, 'Mn-Mn': 294, 'Ni-Mn': 1356, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6944.936323444579 025_LiNiO2_075_LiNi05Mn05O2_148.vasp 
+
+{'Ni-Ni': 937, 'Mn-Mn': 289, 'Ni-Mn': 1366, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6956.403365865675 025_LiNiO2_075_LiNi05Mn05O2_149.vasp 
+
+{'Ni-Ni': 938, 'Mn-Mn': 290, 'Ni-Mn': 1364, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6934.753533772972 025_LiNiO2_075_LiNi05Mn05O2_150.vasp 
+
+{'Ni-Ni': 941, 'Mn-Mn': 293, 'Ni-Mn': 1358, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6934.217016746661 025_LiNiO2_075_LiNi05Mn05O2_151.vasp 
+
+{'Ni-Ni': 972, 'Mn-Mn': 324, 'Ni-Mn': 1296, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6937.359557706792 025_LiNiO2_075_LiNi05Mn05O2_152.vasp 
+
+{'Ni-Ni': 939, 'Mn-Mn': 291, 'Ni-Mn': 1362, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6925.79752108847 025_LiNiO2_075_LiNi05Mn05O2_153.vasp 
+
+{'Ni-Ni': 934, 'Mn-Mn': 286, 'Ni-Mn': 1372, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6925.602643644854 025_LiNiO2_075_LiNi05Mn05O2_154.vasp 
+
+{'Ni-Ni': 932, 'Mn-Mn': 284, 'Ni-Mn': 1376, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6913.417093559486 025_LiNiO2_075_LiNi05Mn05O2_155.vasp 
+
+{'Ni-Ni': 928, 'Mn-Mn': 280, 'Ni-Mn': 1384, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6902.825956284388 025_LiNiO2_075_LiNi05Mn05O2_156.vasp 
+
+{'Ni-Ni': 937, 'Mn-Mn': 289, 'Ni-Mn': 1366, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6927.155538044456 025_LiNiO2_075_LiNi05Mn05O2_157.vasp 
+
+{'Ni-Ni': 956, 'Mn-Mn': 308, 'Ni-Mn': 1328, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6960.4942008016405 025_LiNiO2_075_LiNi05Mn05O2_158.vasp 
+
+{'Ni-Ni': 926, 'Mn-Mn': 278, 'Ni-Mn': 1388, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6923.764501404549 025_LiNiO2_075_LiNi05Mn05O2_159.vasp 
+
+{'Ni-Ni': 937, 'Mn-Mn': 289, 'Ni-Mn': 1366, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6930.173087739931 025_LiNiO2_075_LiNi05Mn05O2_160.vasp 
+
+{'Ni-Ni': 935, 'Mn-Mn': 287, 'Ni-Mn': 1370, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6931.565747391582 025_LiNiO2_075_LiNi05Mn05O2_161.vasp 
+
+{'Ni-Ni': 931, 'Mn-Mn': 283, 'Ni-Mn': 1378, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6927.344055188271 025_LiNiO2_075_LiNi05Mn05O2_162.vasp 
+
+{'Ni-Ni': 939, 'Mn-Mn': 291, 'Ni-Mn': 1362, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6945.860860237803 025_LiNiO2_075_LiNi05Mn05O2_163.vasp 
+
+{'Ni-Ni': 954, 'Mn-Mn': 306, 'Ni-Mn': 1332, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6952.1719935395095 025_LiNiO2_075_LiNi05Mn05O2_164.vasp 
+
+{'Ni-Ni': 944, 'Mn-Mn': 296, 'Ni-Mn': 1352, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6928.757695987367 025_LiNiO2_075_LiNi05Mn05O2_165.vasp 
+
+{'Ni-Ni': 952, 'Mn-Mn': 304, 'Ni-Mn': 1336, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6937.657684436404 025_LiNiO2_075_LiNi05Mn05O2_166.vasp 
+
+{'Ni-Ni': 958, 'Mn-Mn': 310, 'Ni-Mn': 1324, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6944.200037957814 025_LiNiO2_075_LiNi05Mn05O2_167.vasp 
+
+{'Ni-Ni': 932, 'Mn-Mn': 284, 'Ni-Mn': 1376, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6933.946125792721 025_LiNiO2_075_LiNi05Mn05O2_168.vasp 
+
+{'Ni-Ni': 936, 'Mn-Mn': 288, 'Ni-Mn': 1368, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6925.600183358236 025_LiNiO2_075_LiNi05Mn05O2_169.vasp 
+
+{'Ni-Ni': 955, 'Mn-Mn': 307, 'Ni-Mn': 1330, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6953.760643657729 025_LiNiO2_075_LiNi05Mn05O2_170.vasp 
+
+{'Ni-Ni': 948, 'Mn-Mn': 300, 'Ni-Mn': 1344, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6939.663474223177 025_LiNiO2_075_LiNi05Mn05O2_171.vasp 
+
+{'Ni-Ni': 930, 'Mn-Mn': 282, 'Ni-Mn': 1380, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6935.094220926249 025_LiNiO2_075_LiNi05Mn05O2_172.vasp 
+
+{'Ni-Ni': 947, 'Mn-Mn': 299, 'Ni-Mn': 1346, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6931.881851161764 025_LiNiO2_075_LiNi05Mn05O2_173.vasp 
+
+{'Ni-Ni': 946, 'Mn-Mn': 298, 'Ni-Mn': 1348, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6960.675569695646 025_LiNiO2_075_LiNi05Mn05O2_174.vasp 
+
+{'Ni-Ni': 951, 'Mn-Mn': 303, 'Ni-Mn': 1338, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6935.203635482586 025_LiNiO2_075_LiNi05Mn05O2_175.vasp 
+
+{'Ni-Ni': 936, 'Mn-Mn': 288, 'Ni-Mn': 1368, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6947.570993270872 025_LiNiO2_075_LiNi05Mn05O2_176.vasp 
+
+{'Ni-Ni': 949, 'Mn-Mn': 301, 'Ni-Mn': 1342, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6947.596039489215 025_LiNiO2_075_LiNi05Mn05O2_177.vasp 
+
+{'Ni-Ni': 953, 'Mn-Mn': 305, 'Ni-Mn': 1334, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6931.459592936869 025_LiNiO2_075_LiNi05Mn05O2_178.vasp 
+
+{'Ni-Ni': 936, 'Mn-Mn': 288, 'Ni-Mn': 1368, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6929.424234323077 025_LiNiO2_075_LiNi05Mn05O2_179.vasp 
+
+{'Ni-Ni': 956, 'Mn-Mn': 308, 'Ni-Mn': 1328, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6961.028538887283 025_LiNiO2_075_LiNi05Mn05O2_180.vasp 
+
+{'Ni-Ni': 948, 'Mn-Mn': 300, 'Ni-Mn': 1344, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6943.371642575264 025_LiNiO2_075_LiNi05Mn05O2_181.vasp 
+
+{'Ni-Ni': 948, 'Mn-Mn': 300, 'Ni-Mn': 1344, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6948.240205746938 025_LiNiO2_075_LiNi05Mn05O2_182.vasp 
+
+{'Ni-Ni': 947, 'Mn-Mn': 299, 'Ni-Mn': 1346, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6955.573906536226 025_LiNiO2_075_LiNi05Mn05O2_183.vasp 
+
+{'Ni-Ni': 956, 'Mn-Mn': 308, 'Ni-Mn': 1328, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6950.242818484784 025_LiNiO2_075_LiNi05Mn05O2_184.vasp 
+
+{'Ni-Ni': 939, 'Mn-Mn': 291, 'Ni-Mn': 1362, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6941.509696562802 025_LiNiO2_075_LiNi05Mn05O2_185.vasp 
+
+{'Ni-Ni': 932, 'Mn-Mn': 284, 'Ni-Mn': 1376, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6922.848649146179 025_LiNiO2_075_LiNi05Mn05O2_186.vasp 
+
+{'Ni-Ni': 940, 'Mn-Mn': 292, 'Ni-Mn': 1360, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6942.546264854215 025_LiNiO2_075_LiNi05Mn05O2_187.vasp 
+
+{'Ni-Ni': 947, 'Mn-Mn': 299, 'Ni-Mn': 1346, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6967.035319698204 025_LiNiO2_075_LiNi05Mn05O2_188.vasp 
+
+{'Ni-Ni': 949, 'Mn-Mn': 301, 'Ni-Mn': 1342, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6957.890218906505 025_LiNiO2_075_LiNi05Mn05O2_189.vasp 
+
+{'Ni-Ni': 948, 'Mn-Mn': 300, 'Ni-Mn': 1344, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6951.000190142755 025_LiNiO2_075_LiNi05Mn05O2_190.vasp 
+
+{'Ni-Ni': 950, 'Mn-Mn': 302, 'Ni-Mn': 1340, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6944.283226577973 025_LiNiO2_075_LiNi05Mn05O2_191.vasp 
+
+{'Ni-Ni': 950, 'Mn-Mn': 302, 'Ni-Mn': 1340, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6942.99419924697 025_LiNiO2_075_LiNi05Mn05O2_192.vasp 
+
+{'Ni-Ni': 952, 'Mn-Mn': 304, 'Ni-Mn': 1336, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6966.3515182005385 025_LiNiO2_075_LiNi05Mn05O2_193.vasp 
+
+{'Ni-Ni': 961, 'Mn-Mn': 313, 'Ni-Mn': 1318, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6974.479425501056 025_LiNiO2_075_LiNi05Mn05O2_194.vasp 
+
+{'Ni-Ni': 946, 'Mn-Mn': 298, 'Ni-Mn': 1348, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6912.644410456773 025_LiNiO2_075_LiNi05Mn05O2_195.vasp 
+
+{'Ni-Ni': 951, 'Mn-Mn': 303, 'Ni-Mn': 1338, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6967.071847647004 025_LiNiO2_075_LiNi05Mn05O2_196.vasp 
+
+{'Ni-Ni': 962, 'Mn-Mn': 314, 'Ni-Mn': 1316, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6956.5805212905925 025_LiNiO2_075_LiNi05Mn05O2_197.vasp 
+
+{'Ni-Ni': 944, 'Mn-Mn': 296, 'Ni-Mn': 1352, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6956.389024786657 025_LiNiO2_075_LiNi05Mn05O2_198.vasp 
+
+{'Ni-Ni': 952, 'Mn-Mn': 304, 'Ni-Mn': 1336, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6954.46878063567 025_LiNiO2_075_LiNi05Mn05O2_199.vasp 
+
+{'Ni-Ni': 956, 'Mn-Mn': 308, 'Ni-Mn': 1328, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6950.460377021305 025_LiNiO2_075_LiNi05Mn05O2_200.vasp 
+
+{'Ni-Ni': 964, 'Mn-Mn': 316, 'Ni-Mn': 1312, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6951.295887180177 025_LiNiO2_075_LiNi05Mn05O2_201.vasp 
+
+{'Ni-Ni': 957, 'Mn-Mn': 309, 'Ni-Mn': 1326, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6971.03699529874 025_LiNiO2_075_LiNi05Mn05O2_202.vasp 
+
+{'Ni-Ni': 963, 'Mn-Mn': 315, 'Ni-Mn': 1314, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6960.61972442417 025_LiNiO2_075_LiNi05Mn05O2_203.vasp 
+
+{'Ni-Ni': 962, 'Mn-Mn': 314, 'Ni-Mn': 1316, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6963.55245609003 025_LiNiO2_075_LiNi05Mn05O2_204.vasp 
+
+{'Ni-Ni': 934, 'Mn-Mn': 286, 'Ni-Mn': 1372, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6943.309445286041 025_LiNiO2_075_LiNi05Mn05O2_205.vasp 
+
+{'Ni-Ni': 961, 'Mn-Mn': 313, 'Ni-Mn': 1318, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6932.135294502633 025_LiNiO2_075_LiNi05Mn05O2_206.vasp 
+
+{'Ni-Ni': 951, 'Mn-Mn': 303, 'Ni-Mn': 1338, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6945.032800776431 025_LiNiO2_075_LiNi05Mn05O2_207.vasp 
+
+{'Ni-Ni': 950, 'Mn-Mn': 302, 'Ni-Mn': 1340, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6963.153038475939 025_LiNiO2_075_LiNi05Mn05O2_208.vasp 
+
+{'Ni-Ni': 959, 'Mn-Mn': 311, 'Ni-Mn': 1322, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6973.240213866651 025_LiNiO2_075_LiNi05Mn05O2_209.vasp 
+
+{'Ni-Ni': 944, 'Mn-Mn': 296, 'Ni-Mn': 1352, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6960.143793691935 025_LiNiO2_075_LiNi05Mn05O2_210.vasp 
+
+{'Ni-Ni': 947, 'Mn-Mn': 299, 'Ni-Mn': 1346, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6954.403394614749 025_LiNiO2_075_LiNi05Mn05O2_211.vasp 
+
+{'Ni-Ni': 952, 'Mn-Mn': 304, 'Ni-Mn': 1336, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6946.70034334561 025_LiNiO2_075_LiNi05Mn05O2_212.vasp 
+
+{'Ni-Ni': 961, 'Mn-Mn': 313, 'Ni-Mn': 1318, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6972.689991563625 025_LiNiO2_075_LiNi05Mn05O2_213.vasp 
+
+{'Ni-Ni': 969, 'Mn-Mn': 321, 'Ni-Mn': 1302, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6943.040055783573 025_LiNiO2_075_LiNi05Mn05O2_214.vasp 
+
+{'Ni-Ni': 969, 'Mn-Mn': 321, 'Ni-Mn': 1302, 'Li-Li': 2592, 'Li-Ni': 2160, 'Li-Mn': 1296} 6956.633519549177 025_LiNiO2_075_LiNi05Mn05O2_215.vasp 
